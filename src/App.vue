@@ -6,5 +6,7 @@
 
 
     I have update to
+
+    ពហិការឈប់ប្រើផលិតផលខ្មែរ
   </div>
 </template>
